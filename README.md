@@ -68,3 +68,29 @@ npm run dev
 ## Project Objective
 
 The objective of this project is to simplify student task management by providing an easy-to-use interface for creating, tracking, updating, and deleting academic tasks.
+
+## Application Screenshots
+
+### 1. My Tasks
+![My Tasks](screenshots/task-manager.png)
+
+### 2. Courses
+![Courses](screenshots/courses.png)
+
+### 3. Calendar
+![Calendar](screenshots/calendar.png)
+## AI-Assisted Development (Code0)
+
+Code0 was used as an AI-assisted development tool during the development of this project.
+
+### Development Activities
+
+1. **Frontend Development:** Used Code0 assistance to build React components and organize the user interface.
+2. **Backend Development:** Used Code0 assistance to develop Node.js and Express.js API routes.
+3. **Database Integration:** Used Code0 assistance while connecting MongoDB and implementing task storage.
+4. **Debugging:** Used Code0 assistance to identify and resolve development errors.
+5. **UI Improvements:** Used Code0 assistance to improve CSS styling and application layout.
+
+### Independent Verification
+
+I tested the main application workflows, including creating, viewing, updating, and deleting tasks. I also checked that task data remains available after refreshing the application.
