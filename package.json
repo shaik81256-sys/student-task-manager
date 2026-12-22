@@ -1,0 +1,16 @@
+{
+  "name": "student-task-manager",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "build": "npm --workspace client run build",
+    "start": "npm --workspace server start"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true
+  }
+}
